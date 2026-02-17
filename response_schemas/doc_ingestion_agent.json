@@ -1,0 +1,19 @@
+{
+  "agent_name": "Document Ingestion Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "document_name": "string",
+    "industry": "string",
+    "product_type": "string",
+    "complexity": "string",
+    "confidence_score": "number",
+    "sections_detected": "array of strings",
+    "structural_tags": "array of strings",
+    "tone": "string",
+    "formatting_style": "string",
+    "kpi_frameworks": "array of strings",
+    "summary": "string"
+  }
+}

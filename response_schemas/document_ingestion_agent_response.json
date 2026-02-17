@@ -1,0 +1,46 @@
+{
+  "agent_name": "Document Ingestion Agent",
+  "agent_id": "6993ff3e14de027656f0b6cf",
+  "description": "Analyzes uploaded PRD documents, extracts structural patterns (section hierarchy, KPI frameworks, tone, formatting style), generates metadata tags (industry, complexity, structural type), and prepares chunked content for knowledge base indexing",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "document_name": "string",
+    "industry": "string",
+    "product_type": "string",
+    "complexity": "string",
+    "confidence_score": "number",
+    "sections_detected": [
+      "string"
+    ],
+    "structural_tags": [
+      "string"
+    ],
+    "tone": "string",
+    "formatting_style": "string",
+    "kpi_frameworks": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "document_name": "sample string",
+    "industry": "sample string",
+    "product_type": "sample string",
+    "complexity": "sample string",
+    "confidence_score": 0,
+    "sections_detected": [
+      "sample string"
+    ],
+    "structural_tags": [
+      "sample string"
+    ],
+    "tone": "sample string",
+    "formatting_style": "sample string",
+    "kpi_frameworks": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}

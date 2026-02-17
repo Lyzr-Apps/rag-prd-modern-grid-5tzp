@@ -1,0 +1,40 @@
+{
+  "agent_name": "PRD Generation Agent",
+  "agent_id": "6993ff55d1d52b979a74b4af",
+  "description": "Retrieves top relevant PRD chunks from knowledge base using semantic similarity, synthesizes a new PRD grounded in retrieved patterns and structures, adapts tone/format based on user parameters (industry, length, emphasis), and outputs structured Markdown with clear trade-off awareness",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "prd_title": "string",
+    "industry": "string",
+    "product_type": "string",
+    "detail_level": "string",
+    "prd_content": "string",
+    "sections_included": [
+      "string"
+    ],
+    "reference_quality": "string",
+    "word_count": "number"
+  },
+  "example_response": {
+    "prd_title": "sample string",
+    "industry": "sample string",
+    "product_type": "sample string",
+    "detail_level": "sample string",
+    "prd_content": "sample string",
+    "sections_included": [
+      "sample string"
+    ],
+    "reference_quality": "sample string",
+    "word_count": 0
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "doc_ingestion_agent": {
+      "agent_id": "6993ff3e14de027656f0b6cf",
+      "name": "Document Ingestion Agent"
+    },
+    "prd_generation_agent": {
+      "agent_id": "6993ff55d1d52b979a74b4af",
+      "name": "PRD Generation Agent",
+      "rag_id": "6993ff1a869797813b09edd4"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "6993ff1a869797813b09edd4",
+    "rag_name": "prddocumentskbjyvj"
+  }
+}

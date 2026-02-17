@@ -1,0 +1,17 @@
+{
+  "agent_name": "PRD Generation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "has_file_output": true,
+  "schema": {
+    "prd_title": "string",
+    "industry": "string",
+    "product_type": "string",
+    "detail_level": "string",
+    "prd_content": "string (markdown)",
+    "sections_included": "array of strings",
+    "reference_quality": "string",
+    "word_count": "number"
+  }
+}
